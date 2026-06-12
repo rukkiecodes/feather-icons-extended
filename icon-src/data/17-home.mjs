@@ -1,0 +1,18 @@
+export default {
+  'oven': '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><circle cx="7" cy="6" r="1"/><circle cx="11" cy="6" r="1"/><rect x="6" y="12" width="12" height="6" rx="1"/>',
+  'stove': '<rect x="3" y="6" width="18" height="15" rx="2"/><circle cx="8" cy="11" r="2.5"/><circle cx="16" cy="11" r="2.5"/><path d="M6 17h12"/><path d="M6 3v3M18 3v3"/>',
+  'microwave': '<rect x="2" y="5" width="20" height="14" rx="2"/><rect x="5" y="8" width="9" height="8"/><path d="M18 8v8M18 9h.01"/>',
+  'refrigerator': '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14"/><path d="M8 5v3M8 13v4"/>',
+  'washing-machine': '<rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><circle cx="12" cy="13" r="2"/><path d="M7 5h.01M11 5h.01"/>',
+  'iron': '<path d="M3 16a8 8 0 0 1 16-2l2 1-2 1H3z"/><path d="M5 16v2M9 16v2M13 16v2"/><path d="M19 14V9a3 3 0 0 0-3-3H9"/>',
+  'fan': '<circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 3-7s2 4-3 7M14 12c4 0 7 1 7 3s-4 2-7-3M12 14c0 4-1 7-3 7s-2-4 3-7M10 12c-4 0-7-1-7-3s4-2 7 3"/>',
+  'chandelier': '<path d="M12 2v4"/><path d="M5 8h14"/><path d="M12 6a2 2 0 0 0 0 4 2 2 0 0 0 0-4z"/><path d="M5 8v2a3 3 0 0 0 6 0M19 8v2a3 3 0 0 1-6 0M5 10l-1 3h3zM19 10l1 3h-3zM11 12l-1 3h4z"/>',
+  'hourglass': '<path d="M6 2h12M6 22h12"/><path d="M6 2c0 5 6 7 6 10s-6 5-6 10M18 2c0 5-6 7-6 10s6 5 6 10"/>',
+  'alarm-clock': '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/><path d="M5 3 2 6M19 3l3 3M6 19l-2 2M18 19l2 2"/>',
+  'timer': '<circle cx="12" cy="13" r="8"/><path d="M12 13V8M9 2h6"/>',
+  'thermostat': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M12 3v1M21 12h-1M12 21v-1M3 12h1"/>',
+  'fireplace': '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 8h18"/><path d="M9 21v-5a3 3 0 0 1 1-5c0 2 1 2 2 3 1-2 0-4 1-5 2 1 3 4 3 7v5"/>',
+  'vacuum': '<circle cx="9" cy="16" r="5"/><circle cx="9" cy="16" r="1.5"/><path d="M9 11V4a2 2 0 0 1 4 0v3a2 2 0 0 0 2 2h4l2 11"/><path d="M19 21h4"/>',
+  'mirror': '<rect x="6" y="2" width="12" height="18" rx="6"/><path d="M9 6a3 5 0 0 0 0 8"/><path d="M9 22h6"/>',
+  'recycle': '<polygon points="12 5 6 15 18 15"/><path d="M12 5l-2.5 1.5M6 15l.5-3M18 15l-3 .5"/><path d="M9 18h6"/>',
+};
